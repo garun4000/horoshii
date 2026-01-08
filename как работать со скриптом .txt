@@ -1,0 +1,154 @@
+
+Открой VS Code → Терминал
+Перейди в папку:
+
+cd C:\Users\Андрей\MyUploaderProject
+
+Установи библиотеки:
+bash
+pip install firebase-admin pandas
+
+Запусти:
+bash
+python sync_products.py
+= синхронизация товара с фаербаз
+-------------------------------------------------
+
+Как использовать
+Запусти скрипт:
+
+bash
+python xls_to_csv.py
+
+Выбери файл full_catalog.xlsx через диалог
+full_catalog.xlsx делается с файла из базы и сохранить как ....
+
+Получишь products_for_import.xlsx — готовый для sync_products.py
+------------------------------------------------------------------------
+
+📁 Как использовать
+Убедись, что to_delete.txt создан и лежит рядом
+
+Запусти:
+
+bash
+python delete_by_list.py
+Получишь отчёт в консоли
+удаление товара которых нет в базе!
+
+
+==--------------------------------------------
+📂 Теперь у тебя будет:женя дружная
+
+nahodu.by.csv — оригинал.с сайта
+second.xls- второй  с базы
+
+result.xlsx — результат с пересчитанной ценой в рублях (+70%) и новой колонкой site_price для сравнения.
+
+запустить 
+python catalog_parser.py
+или F5-ктрл+шифт+Е
+
+& "C:\Users\Андрей\AppData\Local\Programs\Python\Python313\python.exe" "C:\Users\Андрей\MyUploaderProject\catalog_parser.py"
+________________---------------------------------------------------
+
+сравниваем три файла 
+
+sravnenie.py
+первый файл = nahodu.by.csv с сайта
+второй файл = second.xls с базы(заказ клиента)
+третий файл = third.xls сама база целиком
+  
+python sravnenie.py
+
+------------------------------------------------
+
+в файле magazin.xlsm использую столбец I (девятый ) для сравненеия + три файла из  сравнения 
+первый файл = nahodu.by.csv с сайта артикул категории цена URL_псевдоним"
+второй файл = second.xls с базы(заказ клиента)можно спустыми строками название и цена
+третий файл = third.xls сама база целиком
+
+сравнение цен на сайте в базе и в альбатрос + динамическая цена+цена с сайта по url 
+
+python horoshii.py
+python -i horoshii.py
+ -----------------------------------------------------------------
+
+готовая команда для PowerShell, которая одной строкой создаст виртуальное окружение, активирует его и установит все нужные пакеты:
+python -m venv .venv; .\.venv\Scripts\Activate.ps1; -m pip install --upgrade pip pandas openpyxl xlrd bs4
+ python -m pip install -U webdriver-manager
+
+ python -m pip install webdriver-manager
+
+ python -m pip install selenium
+
+ python -m pip install --upgrade pip pandas openpyxl xlrd bs4
+
+ python -m pip install pip pandas openpyxl xlrd bs4
+
+Активируй окружение:Используй python -m pip вместо pip.
+powershell
+.\.venv\Scripts\Activate.ps1
+
+Установи зависимости:
+powershell
+pip install -r requirements.txt
+
+Установить dev-зависимости:
+powershell
+pip install -r requirements-dev.txt
+
+Проверь:
+powershell
+python -m pip list
+
+🧪 Запуск тестов
+bash
+pytest -v
+
+Запуск линтеров:
+bash
+flake8 .
+black .
+isort .
+pylint test_selenium.py
+-------------------------------------
+C:\soedinenie
+python combined_script.py
+
+---------------------------------------------------------
+C:\soedinenie
+python parse_mnogotehniki.py
+
+
+---------------------------------------------------------
+C:\soedinenie          python horoshii.py
+article_map.csv
+magazin.xlsm
+nahodu.by.csv
+second.xls
+third.xls
+
+
+python integrate_results.py
+
+1.python -m venv .venv --without-pip
+.\.venv\Scripts\Activate.ps1
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+python get-pip.py
+
+2.pip install pandas openpyxl requests beautifulsoup4 chardet
+
+3.py -m ensurepip --upgrade
+py -m pip --version
+pip install xlrd==2.0.1
+
+4.pip install aiohttp tqdm
+
+
+
+
+
+
+
+
